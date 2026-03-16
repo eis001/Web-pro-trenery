@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>(VAŠE JMÉNO) – Osobní fitness trenér</title>
+  <meta
+    name="description"
+    content="Dosáhněte nejlepší formy svého života s osobním trenérem v (VAŠE MĚSTO). Individuální tréninky, transformace postavy a online coaching."
+  />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Volitelné rozšíření Tailwind konfigurace (barvy) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#16a34a',
+            dark: '#020617'
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-50 antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 backdrop-blur border-b border-slate-800/70 bg-slate-950/70">
+      <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+        <a href="#hero" class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-xs font-bold">
+            FT
+          </div>
+          <span class="font-semibold tracking-tight text-sm sm:text-base">
+            (VAŠE JMÉNO)
+          </span>
+        </a>
+
+        <!-- Desktop menu -->
+        <div class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#about" class="hover:text-primary transition-colors">O mně</a>
+          <a href="#services" class="hover:text-primary transition-colors">Služby</a>
+          <a href="#transformations" class="hover:text-primary transition-colors">Transformace</a>
+          <a href="#testimonials" class="hover:text-primary transition-colors">Reference</a>
+          <a href="#pricing" class="hover:text-primary transition-colors">Ceník</a>
+          <a href="#contact" class="hover:text-primary transition-colors">Kontakt</a>
+          <a
+            href="#contact"
+            class="inline-flex items-center rounded-full bg-primary px-4 py-2 text-xs font-semibold text-slate-950 hover:bg-emerald-500 transition-colors"
+          >
+            Domluvit konzultaci
+          </a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button
+          id="mobile-menu-button"
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-slate-200 hover:text-white hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-primary"
+          aria-label="Otevřít menu"
+        >
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="icon-menu" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </nav>
+
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="md:hidden hidden border-t border-slate-800 bg-slate-950/95">
+        <div class="px-4 pt-2 pb-4 space-y-1 text-sm">
+          <a href="#about" class="block py-2 hover:text-primary">O mně</a>
+          <a href="#services" class="block py-2 hover:text-primary">Služby</a>
+          <a href="#transformations" class="block py-2 hover:text-primary">Transformace</a>
+          <a href="#testimonials" class="block py-2 hover:text-primary">Reference</a>
+          <a href="#pricing" class="block py-2 hover:text-primary">Ceník</a>
+          <a href="#contact" class="block py-2 hover:text-primary">Kontakt</a>
+          <a
+            href="#contact"
+            class="mt-2 inline-flex w-full justify-center rounded-full bg-primary px-4 py-2 text-xs font-semibold text-slate-950 hover:bg-emerald-500 transition-colors"
+          >
+            Domluvit konzultaci
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero sekce -->
+      <section
+        id="hero"
+        class="relative overflow-hidden border-b border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950"
+      >
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(45,212,191,0.07),_transparent_55%),radial-gradient(circle_at_bottom,_rgba(56,189,248,0.05),_transparent_55%)]"></div>
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <!-- Text -->
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-400 mb-3">
+              OSOBNÍ TRENÉR • (VAŠE MĚSTO)
+            </p>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold lg:font-bold tracking-tight mb-3">
+              <span class="block">Dosáhněte nejlepší formy</span>
+              <span class="block text-emerald-400">svého života</span>
+            </h1>
+            <p class="text-sm sm:text-base text-slate-200 mb-3 max-w-xl">
+              S podporou osobního trenéra, který vám pomůže vytvořit udržitelný a efektivní plán.
+            </p>
+            <p class="text-sm sm:text-base text-slate-300 mb-7 max-w-xl">
+              Univerzální šablona pro osobní trenéry – prodej svých služeb, představ svou práci a usnadni klientům první krok.
+            </p>
+
+            <!-- CTA buttons -->
+            <div class="flex flex-col sm:flex-row gap-3 sm:items-center mb-7">
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-slate-950 hover:bg-emerald-500 transition-colors shadow-lg shadow-emerald-500/30"
+              >
+                Rezervovat první trénink
+              </a>
+              <a
+                href="#services"
+                class="inline-flex items-center justify-center rounded-full border border-slate-600 px-6 py-3 text-sm font-semibold text-slate-50 hover:border-primary hover:text-primary transition-colors"
+              >
+                Prozkoumat nabízené služby
+              </a>
+            </div>
+
+            <!-- Mini přínosy (neutrální) -->
+            <div class="flex flex-wrap gap-4 text-xs text-slate-300">
+              <div class="flex flex-col">
+                <span class="text-base font-semibold text-emerald-400">Individuální přístup</span>
+                <span>Plán přizpůsobený vašim cílům a možnostem.</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="text-base font-semibold text-emerald-400">Důraz na techniku</span>
+                <span>Bezpečné a efektivní provedení cviků.</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="text-base font-semibold text-emerald-400">Podpora</span>
+                <span>Průběžná motivace a zpětná vazba.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Obrázek / silueta -->
+          <div class="relative">
+            <div
+              class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-emerald-500/20 blur-3xl"
+              aria-hidden="true"
+            ></div>
+            <div
+              class="absolute -left-6 -bottom-12 w-40 h-40 rounded-full bg-sky-500/10 blur-3xl"
+              aria-hidden="true"
+            ></div>
+
+            <div
+              class="relative rounded-3xl border border-slate-800/90 bg-gradient-to-tr from-slate-950 to-slate-900/90 p-4 sm:p-5 flex flex-col gap-4 shadow-2xl shadow-black/60"
+            >
+              <!-- Placeholder blok pro fotku -->
+              <div
+                class="relative aspect-[4/5] sm:aspect-[3/4] rounded-2xl bg-slate-900/80 border border-slate-800 flex items-center justify-center overflow-hidden"
+              >
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(34,197,94,0.22),_transparent_55%)] opacity-70"></div>
+                <div class="relative z-10 flex flex-col items-center justify-center text-[11px] text-slate-300 space-y-1.5">
+                  <div class="w-12 h-12 rounded-full border border-slate-600 bg-slate-900/80 flex items-center justify-center text-[10px] uppercase tracking-[0.18em] text-slate-400">
+                    FOTO
+                  </div>
+                  <p class="font-semibold text-xs text-slate-100">(VAŠE JMÉNO)</p>
+                  <p class="text-[11px] text-slate-400 text-center px-6">
+                    Sem vložte svoji profesionální fotografii nebo branding.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Rychlé info -->
+              <div class="space-y-1.5 text-xs">
+                <div class="flex justify-between">
+                  <span class="text-slate-400">Jméno</span>
+                  <span class="font-medium text-slate-100">(VAŠE JMÉNO)</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-400">Město</span>
+                  <span class="font-medium text-slate-100">(VAŠE MĚSTO)</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-400">Zaměření</span>
+                  <span class="font-medium text-slate-100">(VAŠE SLUŽBA)</span>
+                </div>
+              </div>
+
+              <!-- Důvěryhodnost / statistiky -->
+              <div class="mt-2 pt-2 border-t border-slate-800/80">
+                <div class="flex items-center justify-between gap-2 text-[11px] text-slate-300">
+                  <div class="flex-1 text-left">
+                    <div class="font-semibold text-emerald-400">100+</div>
+                    <div class="text-[10px] text-slate-400">klientů</div>
+                  </div>
+                  <div class="w-px h-8 bg-slate-800/80"></div>
+                  <div class="flex-1 text-center">
+                    <div class="font-semibold text-emerald-400">5 let</div>
+                    <div class="text-[10px] text-slate-400">zkušeností</div>
+                  </div>
+                  <div class="w-px h-8 bg-slate-800/80"></div>
+                  <div class="flex-1 text-right">
+                    <div class="font-semibold text-emerald-400">Individuální</div>
+                    <div class="text-[10px] text-slate-400">přístup</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Neutrální info -->
+              <div class="flex items-center gap-3 text-xs border border-slate-700/80 rounded-2xl px-3 py-2 mt-1.5 bg-slate-950/70">
+                <div class="w-6 h-6 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-400">
+                  ✓
+                </div>
+                <p class="text-slate-300">
+                  Jasně strukturovaný plán, srozumitelné vedení a podpora, která klientům pomáhá vydržet.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proč si vybrat právě mě -->
+      <section class="border-b border-slate-800 bg-slate-950/95">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
+          <div class="text-center max-w-2xl mx-auto mb-8">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-400 mb-2">
+              Proč si vybrat právě mě
+            </p>
+            <p class="text-sm text-slate-300">
+              Zdůrazněte hlavní výhody spolupráce, aby noví klienti rychle pochopili, co mohou očekávat.
+            </p>
+          </div>
+          <div class="grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="border border-slate-800 rounded-2xl bg-slate-900/70 px-4 py-4 flex flex-col gap-2 hover:border-emerald-500/60 transition-colors">
+              <p class="text-sm font-semibold text-slate-50">Individuální přístup</p>
+              <p class="text-xs text-slate-300">
+                Každý plán můžete upravit podle konkrétního klienta, jeho zkušeností a možností.
+              </p>
+            </div>
+            <div class="border border-slate-800 rounded-2xl bg-slate-900/70 px-4 py-4 flex flex-col gap-2 hover:border-emerald-500/60 transition-colors">
+              <p class="text-sm font-semibold text-slate-50">Trénink na míru</p>
+              <p class="text-xs text-slate-300">
+                Prostor pro úpravu tréninkových programů podle cíle – redukce tuku, síla, kondice.
+              </p>
+            </div>
+            <div class="border border-slate-800 rounded-2xl bg-slate-900/70 px-4 py-4 flex flex-col gap-2 hover:border-emerald-500/60 transition-colors">
+              <p class="text-sm font-semibold text-slate-50">Důraz na techniku</p>
+              <p class="text-xs text-slate-300">
+                Vysvětlení a kontrola provedení cviků pro bezpečné a efektivní cvičení.
+              </p>
+            </div>
+            <div class="border border-slate-800 rounded-2xl bg-slate-900/70 px-4 py-4 flex flex-col gap-2 hover:border-emerald-500/60 transition-colors">
+              <p class="text-sm font-semibold text-slate-50">Podpora a motivace</p>
+              <p class="text-xs text-slate-300">
+                Můžete zdůraznit průběžnou komunikaci, motivaci a zpětnou vazbu pro klienty.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sekce o trenérovi -->
+      <section id="about" class="border-b border-slate-800 bg-slate-950">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <div class="mb-7 text-center md:text-left max-w-3xl">
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mb-2">O mně</h2>
+            <p class="text-sm text-slate-300 max-w-xl">
+              Stručně představte sebe, svůj přístup a pro koho jsou vaše služby ideální.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-[1.4fr,1.1fr] gap-8 text-sm text-slate-200">
+            <div class="space-y-3 max-w-3xl">
+              <p class="text-base text-slate-100">
+                Jmenuji se <span class="font-semibold">(VAŠE JMÉNO)</span> a pomáhám lidem dosáhnout jejich fitness cílů – od prvního kroku k pohybu až po doladění formy.
+              </p>
+              <p class="text-sm text-slate-300">
+                Mým cílem je, aby se trénink stal přirozenou součástí vašeho života. Žádné extrémy – jen srozumitelný plán a postupné kroky, které dávají smysl.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <p class="text-xs uppercase tracking-[0.18em] text-slate-400">S čím vám mohu pomoci</p>
+              <ul class="grid grid-cols-2 gap-2 text-xs sm:text-sm">
+                <li class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900/70 px-3 py-2">
+                  <span class="h-4 w-4 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-[10px]">✓</span>
+                  <span>Redukce tuku</span>
+                </li>
+                <li class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900/70 px-3 py-2">
+                  <span class="h-4 w-4 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-[10px]">✓</span>
+                  <span>Budování svalů</span>
+                </li>
+                <li class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900/70 px-3 py-2">
+                  <span class="h-4 w-4 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-[10px]">✓</span>
+                  <span>Zlepšení kondice</span>
+                </li>
+                <li class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900/70 px-3 py-2">
+                  <span class="h-4 w-4 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-[10px]">✓</span>
+                  <span>Zdravý životní styl</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Přehled služeb -->
+      <section id="services" class="border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mb-2">Služby</h2>
+              <p class="text-sm text-slate-300">
+                Vyberte si formu spolupráce, která nejlépe odpovídá vašim preferencím.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 lg:gap-7">
+            <!-- Služba 1 -->
+            <article class="border border-slate-800 rounded-2xl bg-slate-900/80 p-5 flex flex-col transform transition duration-200 hover:border-emerald-400 hover:-translate-y-1 hover:bg-slate-900 shadow-sm hover:shadow-lg hover:shadow-emerald-500/15">
+              <h3 class="text-lg font-semibold mb-1.5 text-slate-50">(VAŠE SLUŽBA) – osobní tréninky</h3>
+              <p class="text-xs text-emerald-400 mb-3 font-medium">
+                Od (VAŠE CENA) Kč / trénink
+              </p>
+              <p class="text-sm text-slate-300 mb-4">
+                Popište osobní tréninky – kde probíhají, jak vypadají a pro koho jsou vhodné.
+              </p>
+              <ul class="text-xs text-slate-300 space-y-1.5 mb-4">
+                <li>• Individuální plán podle vašich cílů</li>
+                <li>• Vysvětlení a kontrola techniky</li>
+                <li>• Průběžná zpětná vazba a úpravy</li>
+              </ul>
+              <span class="mt-auto text-xs text-slate-400">
+                Ideální, pokud preferujete osobní vedení v (VAŠE MĚSTO).
+              </span>
+            </article>
+
+            <!-- Služba 2 -->
+            <article class="border border-slate-800 rounded-2xl bg-slate-900/80 p-5 flex flex-col transform transition duration-200 hover:border-emerald-400 hover:-translate-y-1 hover:bg-slate-900 shadow-sm hover:shadow-lg hover:shadow-emerald-500/15">
+              <h3 class="text-lg font-semibold mb-1.5 text-slate-50">(VAŠE SLUŽBA) – online coaching</h3>
+              <p class="text-xs text-emerald-400 mb-3 font-medium">
+                Od (VAŠE CENA) Kč / měsíc
+              </p>
+              <p class="text-sm text-slate-300 mb-4">
+                Popište online spolupráci – plány na dálku, kontrolní reporty a komunikaci.
+              </p>
+              <ul class="text-xs text-slate-300 space-y-1.5 mb-4">
+                <li>• Tréninkový a případně výživový plán</li>
+                <li>• Pravidelné vyhodnocení pokroku</li>
+                <li>• Podpora přes (VAŠE INSTAGRAM) / e‑mail</li>
+              </ul>
+              <span class="mt-auto text-xs text-slate-400">
+                Pro ty, kteří chtějí vedení odkudkoli – stačí internet a chuť cvičit.
+              </span>
+            </article>
+
+            <!-- Služba 3 -->
+            <article class="border border-slate-800 rounded-2xl bg-slate-900/80 p-5 flex flex-col transform transition duration-200 hover:border-emerald-400 hover:-translate-y-1 hover:bg-slate-900 shadow-sm hover:shadow-lg hover:shadow-emerald-500/15">
+              <h3 class="text-lg font-semibold mb-1.5 text-slate-50">(VAŠE SLUŽBA) – konzultace</h3>
+              <p class="text-xs text-emerald-400 mb-3 font-medium">
+                Od (VAŠE CENA) Kč / konzultace
+              </p>
+              <p class="text-sm text-slate-300 mb-4">
+                Popište jednorázovou konzultaci – nastavení tréninku, jídelníčku nebo revize vašeho postupu.
+              </p>
+              <ul class="text-xs text-slate-300 space-y-1.5 mb-4">
+                <li>• Prostor pro vaše otázky</li>
+                <li>• Doporučení pro další postup</li>
+                <li>• Shrnutí hlavních bodů spolupráce</li>
+              </ul>
+              <span class="mt-auto text-xs text-slate-400">
+                Vhodné jako první krok nebo kontrola směru, kterým se ubíráte.
+              </span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Transformace klientů (neutrální šablona) -->
+      <section id="transformations" class="border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mb-2">Výsledky mých klientů</h2>
+              <p class="text-sm text-slate-300">
+                Ukázky transformací klientů, kteří změnili svůj životní styl s podporou osobního trenéra.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 lg:gap-7">
+            <!-- Transformace 1 -->
+            <article class="border border-slate-700 rounded-2xl bg-slate-900/70 p-4 flex flex-col gap-3 shadow-sm hover:shadow-lg hover:shadow-emerald-500/10 hover:border-emerald-400 transition-colors">
+              <div class="grid grid-cols-2 gap-2 text-[11px]">
+                <div class="aspect-[3/4] rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-slate-400">
+                  BEFORE
+                </div>
+                <div class="aspect-[3/4] rounded-xl bg-slate-900 border border-emerald-500/70 flex items-center justify-center text-emerald-300 shadow-[0_0_18px_rgba(16,185,129,0.18)]">
+                  AFTER
+                </div>
+              </div>
+              <div class="text-xs text-slate-300 space-y-1">
+                <p class="font-semibold">Jméno / přezdívka klienta</p>
+                <p>
+                  Popište stručně výchozí stav klienta, oblast, na kterou jste se zaměřili, a jakou změnu klient vnímá.
+                </p>
+                <p class="text-emerald-400">
+                  Např. zlepšení kondice, větší síla, lepší pocit z pohybu.
+                </p>
+              </div>
+            </article>
+
+            <!-- Transformace 2 -->
+            <article class="border border-slate-700 rounded-2xl bg-slate-900/70 p-4 flex flex-col gap-3 shadow-sm hover:shadow-lg hover:shadow-emerald-500/10 hover:border-emerald-400 transition-colors">
+              <div class="grid grid-cols-2 gap-2 text-[11px]">
+                <div class="aspect-[3/4] rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-slate-400">
+                  BEFORE
+                </div>
+                <div class="aspect-[3/4] rounded-xl bg-slate-900 border border-emerald-500/70 flex items-center justify-center text-emerald-300 shadow-[0_0_18px_rgba(16,185,129,0.18)]">
+                  AFTER
+                </div>
+              </div>
+              <div class="text-xs text-slate-300 space-y-1">
+                <p class="font-semibold">Jméno / přezdívka klienta</p>
+                <p>
+                  Ukažte jiný typ cíle – například posílení, návrat k pohybu nebo celkovou změnu životního stylu.
+                </p>
+                <p class="text-emerald-400">
+                  Např. větší jistota v posilovně, pravidelný pohyb, lepší návyky.
+                </p>
+              </div>
+            </article>
+
+            <!-- Transformace 3 -->
+            <article class="border border-slate-700 rounded-2xl bg-slate-900/70 p-4 flex flex-col gap-3 shadow-sm hover:shadow-lg hover:shadow-emerald-500/10 hover:border-emerald-400 transition-colors">
+              <div class="grid grid-cols-2 gap-2 text-[11px]">
+                <div class="aspect-[3/4] rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-slate-400">
+                  BEFORE
+                </div>
+                <div class="aspect-[3/4] rounded-xl bg-slate-900 border border-emerald-500/70 flex items-center justify-center text-emerald-300 shadow-[0_0_18px_rgba(16,185,129,0.18)]">
+                  AFTER
+                </div>
+              </div>
+              <div class="text-xs text-slate-300 space-y-1">
+                <p class="font-semibold">Jméno / přezdívka klienta</p>
+                <p>
+                  Můžete zmínit také změny v každodenním fungování – více energie, menší únava či lepší vnímání vlastního těla.
+                </p>
+                <p class="text-emerald-400">
+                  Např. více energie během dne, lepší držení těla, radost z pohybu.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reference klientů (neutrální šablona) -->
+      <section id="testimonials" class="border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mb-2">Reference</h2>
+              <p class="text-sm text-slate-300">
+                Doporučení klientů pomáhají novým zájemcům udělat si představu o vaší spolupráci.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 text-sm">
+            <!-- Reference 1 -->
+            <figure class="border border-slate-800 rounded-2xl bg-slate-900/70 p-5 flex flex-col gap-3 shadow-sm shadow-black/30">
+              <div class="flex items-center justify-between text-[11px] text-slate-400">
+                <span>Klientská reference</span>
+                <span class="text-emerald-400 text-sm" aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="text-slate-200">
+                „Doplňte krátké vyjádření klienta o tom, jak spolupráce probíhala a co mu nejvíce pomohlo.“
+              </p>
+              <figcaption class="text-xs text-slate-400">
+                — Jméno klienta, typ spolupráce
+              </figcaption>
+            </figure>
+
+            <!-- Reference 2 -->
+            <figure class="border border-slate-800 rounded-2xl bg-slate-900/70 p-5 flex flex-col gap-3 shadow-sm shadow-black/30">
+              <div class="flex items-center justify-between text-[11px] text-slate-400">
+                <span>Klientská reference</span>
+                <span class="text-emerald-400 text-sm" aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="text-slate-200">
+                „Zaměřte se na pocity – lepší jistota při cvičení, motivace, jasný plán a podpora.“
+              </p>
+              <figcaption class="text-xs text-slate-400">
+                — Jméno klienta, (VAŠE MĚSTO) / online
+              </figcaption>
+            </figure>
+
+            <!-- Reference 3 -->
+            <figure class="border border-slate-800 rounded-2xl bg-slate-900/70 p-5 flex flex-col gap-3 shadow-sm shadow-black/30">
+              <div class="flex items-center justify-between text-[11px] text-slate-400">
+                <span>Klientská reference</span>
+                <span class="text-emerald-400 text-sm" aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="text-slate-200">
+                „Krátký příběh, jak se klient posunul – ať už fyzicky, nebo v návycích a vztahu k pohybu.“
+              </p>
+              <figcaption class="text-xs text-slate-400">
+                — Jméno klienta, forma spolupráce
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ceník (neutrální) -->
+      <section id="pricing" class="border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mb-2">Ceník</h2>
+              <p class="text-sm text-slate-300">
+                Upravte ceny podle místa, typu služeb a zkušeností. Níže jsou pouze šablony.
+              </p>
+            </div>
+            <p class="text-xs text-slate-400 max-w-sm">
+              Můžete přidat více balíčků nebo rozdělit ceny pro různé typy spolupráce.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 lg:gap-7">
+            <!-- Balíček 1 -->
+            <article class="border border-slate-800 rounded-2xl bg-slate-900/70 p-5 flex flex-col">
+              <h3 class="text-lg font-semibold mb-1">Osobní trénink 1:1</h3>
+              <p class="text-xs text-slate-400 mb-4">Standardní individuální lekce.</p>
+              <p class="text-2xl font-bold text-emerald-400 mb-1">(VAŠE CENA)</p>
+              <p class="text-xs text-slate-400 mb-4">za 1 trénink (doplňte délku lekce)</p>
+              <ul class="text-xs text-slate-300 space-y-1 mb-4">
+                <li>• Individuální plán dle cílů</li>
+                <li>• Vysvětlení a kontrola techniky</li>
+                <li>• Základní doporučení k dalším krokům</li>
+              </ul>
+              <a
+                href="#contact"
+                class="mt-auto inline-flex justify-center rounded-full border border-emerald-500/60 px-4 py-2 text-xs font-semibold text-emerald-400 hover:bg-emerald-500/15 hover:text-emerald-300 transition-colors"
+              >
+                Vybrat osobní trénink 1:1
+              </a>
+            </article>
+
+            <!-- Balíček 2 (zvýrazněný) -->
+            <article class="border border-emerald-500/70 rounded-2xl bg-gradient-to-b from-slate-900 to-slate-900/80 p-5 flex flex-col shadow-xl shadow-emerald-500/25 scale-[1.02] ring-1 ring-emerald-500/40">
+              <div class="flex items-center justify-between mb-2">
+                <h3 class="text-lg font-semibold">Balíček tréninků</h3>
+                <span class="text-[10px] uppercase tracking-[0.18em] text-emerald-400 bg-emerald-500/10 px-2 py-1 rounded-full">
+                  Nejoblíbenější
+                </span>
+              </div>
+              <p class="text-xs text-slate-300 mb-4">
+                Výhodnější varianta pro ty, kteří chtějí pravidelnou spolupráci.
+              </p>
+              <p class="text-2xl font-bold text-emerald-400 mb-1">(VAŠE CENA)</p>
+              <p class="text-xs text-slate-400 mb-4">za balíček (doplňte počet tréninků a platnost)</p>
+              <ul class="text-xs text-slate-200 space-y-1 mb-4">
+                <li>• Více osobních tréninků v rámci jednoho balíčku</li>
+                <li>• Průběžná úprava tréninkového plánu</li>
+                <li>• Základní doporučení k výživě (dle vašeho zaměření)</li>
+              </ul>
+              <a
+                href="#contact"
+                class="mt-auto inline-flex justify-center rounded-full bg-primary px-4 py-2.5 text-xs font-semibold text-slate-950 hover:bg-emerald-500 transition-colors shadow-lg shadow-emerald-500/30"
+              >
+                Vybrat balíček tréninků
+              </a>
+            </article>
+
+            <!-- Balíček 3 -->
+            <article class="border border-slate-800 rounded-2xl bg-slate-900/70 p-5 flex flex-col">
+              <h3 class="text-lg font-semibold mb-1">Online spolupráce</h3>
+              <p class="text-xs text-slate-400 mb-4">Vedení na dálku (měsíční spolupráce).</p>
+              <p class="text-2xl font-bold text-emerald-400 mb-1">(VAŠE CENA)</p>
+              <p class="text-xs text-slate-400 mb-4">za měsíc spolupráce</p>
+              <ul class="text-xs text-slate-300 space-y-1 mb-4">
+                <li>• Tréninkový plán na míru</li>
+                <li>• Pravidelné vyhodnocení pokroku</li>
+                <li>• Dotazy přes (VAŠE INSTAGRAM) / e‑mail</li>
+              </ul>
+              <a
+                href="#contact"
+                class="mt-auto inline-flex justify-center rounded-full border border-emerald-500/60 px-4 py-2 text-xs font-semibold text-emerald-400 hover:bg-emerald-500/15 hover:text-emerald-300 transition-colors"
+              >
+                Vybrat online spolupráci
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kontakt + formulář -->
+      <section id="contact" class="border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <div class="grid lg:grid-cols-[1.2fr,1fr] gap-10">
+            <!-- Text + kontakty -->
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mb-3">Kontakt</h2>
+              <p class="text-sm text-slate-300 mb-4 max-w-xl">
+                Napište několik vět o sobě, svých cílech a možnostech. Ozvu se vám zpět a domluvíme se na
+                dalším postupu – ať už osobně v (VAŠE MĚSTO), nebo online.
+              </p>
+
+              <div class="space-y-3 text-sm text-slate-200 mb-5">
+                <p>
+                  <span class="text-slate-400">Telefon:</span>
+                  <span class="font-semibold"> (VAŠE TELEFONNÍ ČÍSLO)</span>
+                </p>
+                <p>
+                  <span class="text-slate-400">Instagram:</span>
+                  <a
+                    href="https://instagram.com/(VAŠE INSTAGRAM)"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="font-semibold text-emerald-400 hover:text-emerald-300"
+                  >
+                    @(VAŠE INSTAGRAM)
+                  </a>
+                </p>
+                <p>
+                  <span class="text-slate-400">Místo působení:</span>
+                  <span class="font-semibold"> (VAŠE MĚSTO)</span>
+                </p>
+              </div>
+
+              <div class="space-y-2 text-xs text-slate-400 max-w-md">
+                <p>
+                  Formulář můžete připojit k libovolné službě pro zpracování (e‑mail, SimpleForm, Formspree,
+                  vlastní backend…). Zde slouží jako univerzální vizuální šablona.
+                </p>
+                <p class="text-slate-300">
+                  Rezervace je možná také přes Instagram nebo telefon – zvolte způsob, který vám vyhovuje.
+                </p>
+              </div>
+            </div>
+
+            <!-- Formulář -->
+            <div class="border border-slate-800 rounded-2xl bg-slate-900/70 p-5 sm:p-6 shadow-sm shadow-black/40">
+              <form
+                action="#"
+                method="post"
+                class="space-y-4 text-sm"
+              >
+                <div>
+                  <label for="name" class="block text-xs font-medium text-slate-300 mb-1">Jméno a příjmení</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Zadejte své jméno"
+                    class="w-full rounded-xl border border-slate-700 bg-slate-950/60 px-3 py-2 text-sm text-slate-50 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 focus:outline-none transition"
+                  />
+                </div>
+
+                <div>
+                  <label for="email" class="block text-xs font-medium text-slate-300 mb-1">E‑mail</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="vas@email.cz"
+                    class="w-full rounded-xl border border-slate-700 bg-slate-950/60 px-3 py-2 text-sm text-slate-50 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition"
+                  />
+                </div>
+
+                <div>
+                  <label for="goal" class="block text-xs font-medium text-slate-300 mb-1">Jaký je váš hlavní cíl?</label>
+                  <select
+                    id="goal"
+                    name="goal"
+                    class="w-full rounded-xl border border-slate-700 bg-slate-950/60 px-3 py-2 text-sm text-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition"
+                  >
+                    <option value="">Vyberte možnost</option>
+                    <option>Zlepšit kondici</option>
+                    <option>Zlepšit zdraví / záda</option>
+                    <option>Upravit postavu</option>
+                    <option>Získat vztah k pohybu</option>
+                    <option>Jiný cíl</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-medium text-slate-300 mb-1">Stručně o vás</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Napište pár vět o sobě, svých dosavadních zkušenostech s pohybem a co byste chtěli změnit."
+                    class="w-full rounded-xl border border-slate-700 bg-slate-950/60 px-3 py-2 text-sm text-slate-50 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full inline-flex justify-center rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-slate-950 hover:bg-emerald-500 transition-colors shadow-md shadow-emerald-500/25"
+                >
+                  Odeslat nezávaznou poptávku
+                </button>
+
+                <p class="text-[11px] text-slate-500">
+                  Odesláním formuláře souhlasíte se zpracováním svých údajů za účelem domluvy spolupráce.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-xs text-slate-400 space-y-4">
+        <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between">
+          <p class="text-slate-300">
+            © <span id="year"></span> (VAŠE JMÉNO) – osobní trenér v (VAŠE MĚSTO).
+          </p>
+          <button
+            type="button"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' });"
+            class="inline-flex items-center gap-1 text-slate-400 hover:text-emerald-400 transition-colors"
+          >
+            <span>Zpět nahoru</span>
+          </button>
+        </div>
+        <div class="grid gap-3 sm:grid-cols-[1.5fr,1fr]">
+          <div class="space-y-1.5">
+            <p class="text-slate-300 font-medium">(VAŠE JMÉNO)</p>
+            <div class="flex flex-wrap gap-x-5 gap-y-1.5">
+              <span>
+                <span class="text-slate-500">Město:</span>
+                <span class="text-slate-300"> (VAŠE MĚSTO)</span>
+              </span>
+              <span>
+                <span class="text-slate-500">Telefon:</span>
+                <span class="text-slate-300"> (VAŠE TELEFONNÍ ČÍSLO)</span>
+              </span>
+              <span>
+                <span class="text-slate-500">E‑mail:</span>
+                <span class="text-slate-300"> vas@email.cz</span>
+              </span>
+            </div>
+            <p class="text-[11px] text-slate-500">
+              © 2026 (VAŠE JMÉNO)
+            </p>
+          </div>
+          <div class="flex flex-col items-start sm:items-end gap-1.5">
+            <a
+              href="https://instagram.com/(VAŠE INSTAGRAM)"
+              target="_blank"
+              rel="noreferrer"
+              class="inline-flex items-center gap-1 hover:text-emerald-400 transition-colors"
+            >
+              <span>Instagram</span>
+              <span class="text-slate-300">@(VAŠE INSTAGRAM)</span>
+            </a>
+            <p class="text-[11px] text-slate-500">
+              Sledujte aktuální tréninky, tipy a výsledky klientů.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Minimalní JavaScript (mobilní menu + rok) -->
+  <script>
+    // Aktuální rok ve footeru
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle mobilního menu
+    const mobileButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (mobileButton && mobileMenu) {
+      mobileButton.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
+
